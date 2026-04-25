@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Ramesh Mali",
+    "category": "farming",
+    "price": 1200,
+    "rating": 4.8,
+    "location": "Rajapur",
+    "availability": "Today",
+    "contact": "+91 98765 43210",
+    "description": "Tractor support for sowing, ploughing, and harvesting."
+  },
+  {
+    "id": 2,
+    "name": "Sita Devi",
+    "category": "labour",
+    "price": 450,
+    "rating": 4.6,
+    "location": "Rajapur",
+    "availability": "2 days",
+    "contact": "+91 91234 56789",
+    "description": "Daily wage work for farm labour and household assistance."
+  },
+  {
+    "id": 3,
+    "name": "Anil Transport",
+    "category": "transport",
+    "price": 1100,
+    "rating": 4.7,
+    "location": "Rajapur",
+    "availability": "Today",
+    "contact": "+91 99876 54321",
+    "description": "Goods transport with small truck and fast local delivery."
+  }
+]

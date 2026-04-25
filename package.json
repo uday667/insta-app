@@ -1,0 +1,14 @@
+{
+  "name": "local-service-connect",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve frontend",
+    "backend": "cd backend && npm start",
+    "dev": "npx concurrently \"npx serve frontend\" \"cd backend && npx nodemon server.js\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "serve": "^14.2.0"
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "providerId": 1,
+    "customerName": "Ravi Kumar",
+    "workDescription": "Tractor help for 3 acres of wheat sowing.",
+    "workDate": "2026-05-01",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "providerId": 3,
+    "customerName": "Sunita Devi",
+    "workDescription": "Transport building materials to village site.",
+    "workDate": "2026-05-04",
+    "status": "confirmed"
+  }
+]

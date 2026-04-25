@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Service Connect</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <strong>Local Service Connect</strong>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#providers">Providers</a>
+        <a href="#register">Register</a>
+        <a href="#backend">Backend</a>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <div class="hero-copy reveal-item">
+        <span class="badge">Trusted local services</span>
+        <h1>Book labour, transport, and farming support in your community</h1>
+        <p>Help farmers, households, and contractors connect with verified workers quickly. Clear pricing, easy booking, and local support in your area.</p>
+        <div class="hero-actions">
+          <a href="#providers" class="button button-primary">Explore providers</a>
+          <a href="#register" class="button button-secondary">Register as provider</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal-item">
+        <img src="assets/hero-illustration.svg" alt="Community service illustration" class="hero-image" />
+      </div>
+
+      <div class="hero-visual reveal-item">
+        <div class="hero-card hero-card-large">
+          <span>Farming</span>
+          <strong>Tractors & harvesting</strong>
+        </div>
+        <div class="hero-card hero-card-small card-top">
+          <span>Transport</span>
+          <strong>Goods delivery</strong>
+        </div>
+        <div class="hero-card hero-card-small card-bottom">
+          <span>Labour</span>
+          <strong>Daily wage help</strong>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="services" class="section section-waves reveal-item">
+      <div class="section-intro">
+        <p class="eyebrow">One platform, many local needs</p>
+        <h2>Service categories built for village and small-town life</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Labour</h3>
+          <p>Household and farm labour, daily workers, helpers, and trusted field support.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Transport</h3>
+          <p>Small trucks, tractors, material delivery, and driver services for local routes.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Farming</h3>
+          <p>Ploughing, sowing, harvesting, pest control, and crop care from verified providers.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Contractors</h3>
+          <p>Home repairs, fencing, construction and maintenance work with clear pricing.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Household</h3>
+          <p>Cleaning, cooking, childcare, and daily home services with easy booking.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="search-panel reveal-item" aria-labelledby="search-heading">
+      <div class="section-header">
+        <p class="eyebrow">Search</p>
+        <h2 id="search-heading">Find the right provider in your area</h2>
+      </div>
+      <div class="search-row">
+        <label>
+          Your village / town
+          <input id="areaInput" type="text" placeholder="Rajapur" value="Rajapur" />
+        </label>
+        <label>
+          Category
+          <select id="categorySelect">
+            <option value="all">All categories</option>
+            <option value="labour">Labour</option>
+            <option value="transport">Transport</option>
+            <option value="farming">Farming</option>
+            <option value="contractor">Contractor</option>
+            <option value="household">Household</option>
+          </select>
+        </label>
+        <button id="searchButton">Search providers</button>
+      </div>
+      <p class="note">स्थानीय भाषा में खोज और बुकिंग के लिए समर्थित।</p>
+    </section>
+
+    <section id="providers" class="section providers reveal-item" aria-labelledby="providers-heading">
+      <div class="section-header">
+        <p class="eyebrow">Verified listings</p>
+        <h2 id="providers-heading">Available providers in your area</h2>
+      </div>
+      <div id="providerList" class="provider-list"></div>
+    </section>
+
+    <section id="register" class="section provider-actions reveal-item" aria-labelledby="register-heading">
+      <div class="section-header">
+        <p class="eyebrow">Provider onboarding</p>
+        <h2 id="register-heading">Register your service profile</h2>
+      </div>
+      <form id="providerForm" class="provider-form">
+        <div class="form-grid">
+          <label>
+            Name
+            <input type="text" id="providerName" placeholder="Your name" required />
+          </label>
+          <label>
+            Service type
+            <select id="providerCategory" required>
+              <option value="labour">Labour</option>
+              <option value="transport">Transport</option>
+              <option value="farming">Farming</option>
+              <option value="contractor">Contractor</option>
+              <option value="household">Household</option>
+            </select>
+          </label>
+          <label>
+            Price per day
+            <input type="number" id="providerPrice" placeholder="₹ amount" required />
+          </label>
+          <label>
+            Location
+            <input type="text" id="providerLocation" placeholder="Village or town" required />
+          </label>
+          <label>
+            Contact number
+            <input type="text" id="providerContact" placeholder="Phone or WhatsApp" required />
+          </label>
+        </div>
+        <button type="submit" class="button button-primary">Register provider</button>
+      </form>
+      <div id="providerMessage" class="message"></div>
+    </section>
+
+    <section class="section how-it-works reveal-item">
+      <div class="section-header">
+        <p class="eyebrow">How it works</p>
+        <h2>Simple booking flow for customers and providers</h2>
+      </div>
+      <div class="flow-grid">
+        <article class="flow-step">
+          <strong>1</strong>
+          <h3>Search services</h3>
+          <p>Choose a category and location to find local providers quickly.</p>
+        </article>
+        <article class="flow-step">
+          <strong>2</strong>
+          <h3>Compare providers</h3>
+          <p>View price, rating, availability, and contact details before booking.</p>
+        </article>
+        <article class="flow-step">
+          <strong>3</strong>
+          <h3>Send booking request</h3>
+          <p>Book the work and let the provider confirm, complete, and get paid.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="backend" class="section backend-config reveal-item">
+      <div class="section-header">
+        <p class="eyebrow">Backend ready</p>
+        <h2>Backend configuration for Supabase or MongoDB</h2>
+      </div>
+      <div class="backend-grid">
+        <article class="backend-card">
+          <h3>Supabase</h3>
+          <p>Use the `supabase-js` integration and configure `SUPABASE_URL` and `SUPABASE_KEY` in `.env`.</p>
+        </article>
+        <article class="backend-card">
+          <h3>MongoDB</h3>
+          <p>Use a compatible MongoDB URI to connect to `providers` and `bookings` collections.</p>
+        </article>
+        <article class="backend-card">
+          <h3>Local development</h3>
+          <p>Run the backend server with `npm install` and `npm start` from the `backend` folder.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Local Service Connect — building trusted local work connections for villages and small towns.</p>
+  </footer>
+
+  <div id="bookingModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="modal-content">
+      <button class="close-button" aria-label="Close booking">×</button>
+      <h3 id="bookingTitle">Book provider</h3>
+      <p id="bookingDescription"></p>
+      <form id="bookingForm">
+        <label>
+          Your name
+          <input type="text" id="customerName" required />
+        </label>
+        <label>
+          Work description
+          <textarea id="workDescription" rows="3" required></textarea>
+        </label>
+        <label>
+          Preferred date
+          <input type="date" id="workDate" required />
+        </label>
+        <button type="submit" class="button button-primary">Send booking request</button>
+      </form>
+      <div id="bookingMessage" class="message"></div>
+    </div>
+  </div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
